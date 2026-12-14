@@ -1,0 +1,67 @@
+{
+  "source_css_url": "https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&family=Outfit&display=swap",
+  "font_faces": [
+    {
+      "family": "Work Sans",
+      "style": "normal",
+      "weight": "300",
+      "url": "https://fonts.gstatic.com/s/worksans/v24/QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32KxfXNig.ttf",
+      "file": "work-sans-300-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Work Sans",
+      "style": "normal",
+      "weight": "400",
+      "url": "https://fonts.gstatic.com/s/worksans/v24/QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K0nXNig.ttf",
+      "file": "work-sans-400-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Work Sans",
+      "style": "normal",
+      "weight": "500",
+      "url": "https://fonts.gstatic.com/s/worksans/v24/QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K3vXNig.ttf",
+      "file": "work-sans-500-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Work Sans",
+      "style": "normal",
+      "weight": "600",
+      "url": "https://fonts.gstatic.com/s/worksans/v24/QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K5fQNig.ttf",
+      "file": "work-sans-600-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Work Sans",
+      "style": "normal",
+      "weight": "700",
+      "url": "https://fonts.gstatic.com/s/worksans/v24/QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K67QNig.ttf",
+      "file": "work-sans-700-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Outfit",
+      "style": "normal",
+      "weight": "400",
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1C4E.ttf",
+      "file": "outfit-400.ttf"
+    },
+    {
+      "family": "Outfit",
+      "style": "normal",
+      "weight": "600",
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4e6yC4E.ttf",
+      "file": "outfit-600.ttf"
+    },
+    {
+      "family": "Outfit",
+      "style": "normal",
+      "weight": "700",
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4deyC4E.ttf",
+      "file": "outfit-700.ttf"
+    }
+  ],
+  "license": "SIL Open Font License; exact license files saved per family"
+}

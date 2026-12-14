@@ -1,0 +1,21 @@
+{
+  "mode": "segment-catalog",
+  "reference": "crisp-barbershop",
+  "mapping": {
+    "hero": "Proposed Italian barber statement, licensed illustrative haircut photo; real WhatsApp CTA",
+    "introduction": "Verified Bergamo barber offer; no founding-year or client-count claim",
+    "hover-navigation": "Five real onsite sections with different licensed photos",
+    "location-accordions": "Bergamo address and contact/practical information; no second branch",
+    "services": "Haircut, beard and enquiry topics supported by business classification; no unpublished prices/tiered staff",
+    "portfolio": "Clearly labeled illustrative style references, never claimed client work; original Facebook link",
+    "collaborations": "Editorial business video introduction, no unverified partners",
+    "marquee": "Verified haircut/beard/Bergamo words instead partner logos; same continuous loop",
+    "full-bleed-feature": "Official native public Facebook travel diary; Mexico context does not relocate shop; factual mandatory video extension",
+    "footer": "Direct contact, single verified address, illustrative mosaic, proposed typographic brand"
+  },
+  "exceptions": [
+    "No invented prices/tiers/branches/years/academy/partners.",
+    "Official native video adds context and safe reserved portrait player; source full-bleed feature slot adapted for mandatory valid business video.",
+    "Top header restored below250px; keyboard/reduced motion instant; marquee pause provided."
+  ]
+}

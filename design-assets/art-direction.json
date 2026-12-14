@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "id": "crisp-barbershop",
+  "name": "CRISP Barbershop homepage",
+  "status": "ready",
+  "created_on": "2026-12-14",
+  "references": [
+    {
+      "type": "website",
+      "url": "https://www.crispmtl.com/",
+      "canonical_url": "https://crispmtl.com/",
+      "evidence_path": "catalog/art-directions/references/crisp-barbershop/engineering/evidence/desktop-hero.png",
+      "sha256": "e7d00a49bec889b54807106fc6e1073491aa275c9118001aad0c276228a31b7f",
+      "method": "Two viewport DOM + public CSS/JS + actual internal scrolling and recorded menu/hover/accordion interactions"
+    }
+  ],
+  "engineering": "catalog/art-directions/references/crisp-barbershop/engineering/blueprint.json",
+  "observed_visuals": "Full-viewport barber photograph, oversized centered statement, inset editorial1/3photo and2/3narrative, five hover portals, location accordion, three service columns, three portraits, moving strip, immersive feature and oversized contact footer.",
+  "art_direction_prompt": "Preserve measured container geometry and responsive behavior; page scales to lower-right quarter for menu; actual source motion parameters. Apply mandatory UIUX colors/fonts, different licensed media, truthful single-location Italian business content.",
+  "global_rules": [
+    "Viewport internal scroll root",
+    "32px/16px edges",
+    "Hero100svh",
+    "196px intro gap",
+    "196px/96px section gaps",
+    "Menu scale.5 bottom right600ms power3.inOut",
+    "Accordion300ms power1.inOut",
+    "Hover image400ms and\u00b12deg",
+    "Marquee10s linear reverse infinite with access controls"
+  ],
+  "section_rules": {
+    "hero": {
+      "root_node_ids": {
+        "desktop": "desktop-node-25",
+        "mobile": "mobile-node-25"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1000
+        },
+        "mobile": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      }
+    },
+    "introduction": {
+      "root_node_ids": {
+        "desktop": "desktop-node-46",
+        "mobile": "mobile-node-46"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 32,
+          "y": 1196,
+          "width": 1376,
+          "height": 660
+        },
+        "mobile": {
+          "x": 16,
+          "y": 1040,
+          "width": 358,
+          "height": 762
+        }
+      }
+    },
+    "hover-navigation": {
+      "root_node_ids": {
+        "desktop": "desktop-node-63",
+        "mobile": "mobile-node-63"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 32,
+          "y": 2052,
+          "width": 1376,
+          "height": 500
+        },
+        "mobile": {
+          "x": 16,
+          "y": 1898,
+          "width": 358,
+          "height": 175
+        }
+      }
+    },
+    "location-accordions": {
+      "root_node_ids": {
+        "desktop": "desktop-node-82",
+        "mobile": "mobile-node-82"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 32,
+          "y": 2748,
+          "width": 1376,
+          "height": 310
+        },
+        "mobile": {
+          "x": 16,
+          "y": 2169,
+          "width": 358,
+          "height": 306
+        }
+      }
+    },
+    "services": {
+      "root_node_ids": {
+        "desktop": "desktop-node-215",
+        "mobile": "mobile-node-215"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 32,
+          "y": 3254,
+          "width": 1376,
+          "height": 573
+        },
+        "mobile": {
+          "x": 16,
+          "y": 2571,
+          "width": 358,
+          "height": 935
+        }
+      }
+    },
+    "portfolio": {
+      "root_node_ids": {
+        "desktop": "desktop-node-293",
+        "mobile": "mobile-node-293"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 32,
+          "y": 4023,
+          "width": 1376,
+          "height": 869
+        },
+        "mobile": {
+          "x": 16,
+          "y": 3602,
+          "width": 358,
+          "height": 413
+        }
+      }
+    },
+    "collaborations": {
+      "root_node_ids": {
+        "desktop": "desktop-node-326",
+        "mobile": "mobile-node-326"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 32,
+          "y": 5088,
+          "width": 1376,
+          "height": 137
+        },
+        "mobile": {
+          "x": 16,
+          "y": 4111,
+          "width": 358,
+          "height": 170
+        }
+      }
+    },
+    "marquee": {
+      "root_node_ids": {
+        "desktop": "desktop-node-337",
+        "mobile": "mobile-node-337"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 5257,
+          "width": 1440,
+          "height": 128
+        },
+        "mobile": {
+          "x": 0,
+          "y": 4313,
+          "width": 390,
+          "height": 128
+        }
+      }
+    },
+    "full-bleed-feature": {
+      "root_node_ids": {
+        "desktop": "desktop-node-356",
+        "mobile": "mobile-node-356"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 5581,
+          "width": 1440,
+          "height": 1000
+        },
+        "mobile": {
+          "x": 0,
+          "y": 4537,
+          "width": 390,
+          "height": 422
+        }
+      }
+    },
+    "footer": {
+      "root_node_ids": {
+        "desktop": "desktop-node-366",
+        "mobile": "mobile-node-366"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 6581,
+          "width": 1440,
+          "height": 1364.71875
+        },
+        "mobile": {
+          "x": 0,
+          "y": 4959,
+          "width": 390,
+          "height": 1201.6875
+        }
+      }
+    }
+  },
+  "authority": {
+    "layout_motion": "reference_owned",
+    "colors_typography": "uiux_owned",
+    "facts": "business brief"
+  }
+}

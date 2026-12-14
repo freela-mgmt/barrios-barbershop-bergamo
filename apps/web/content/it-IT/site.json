@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "title": "Barrio’s Barbershop — Bergamo",
+    "description": "Capelli e barba a Bergamo. Barrio’s Barbershop, Via Pietro Ruggeri da Stabello72/A. Contatti diretti su WhatsApp e Facebook."
+  },
+  "brand": {
+    "name": "BARRIO’S",
+    "fullName": "Barrio’s Barbershop",
+    "city": "Bergamo",
+    "phone": "+393516048101",
+    "phoneLabel": "+39 351 604 8101",
+    "email": "barriosbarbershop@outlook.it",
+    "whatsapp": "https://wa.me/393516048101",
+    "facebook": "https://www.facebook.com/people/Barrios-Barbershop/100056493019102/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Barrio%27s+Barbershop+Via+Pietro+Ruggeri+da+Stabello+72+A+Bergamo",
+    "address": "Via Pietro Ruggeri da Stabello72/A, Bergamo"
+  },
+  "nav": [
+    {
+      "label": "La barberia",
+      "href": "#barberia"
+    },
+    {
+      "label": "Servizi",
+      "href": "#servizi"
+    },
+    {
+      "label": "Stile",
+      "href": "#stile"
+    },
+    {
+      "label": "Diario",
+      "href": "#diario"
+    },
+    {
+      "label": "Dove siamo",
+      "href": "#bergamo"
+    },
+    {
+      "label": "Contatti",
+      "href": "#contatti"
+    }
+  ],
+  "hero": {
+    "title": "CAPELLI, BARBA.\nIL TUO BARRIO.",
+    "action": "SCRIVICI"
+  },
+  "intro": {
+    "eyebrow": "La barberia",
+    "location": "Bergamo, Italia",
+    "title": "UN TAGLIO.\nUN RITMO.\nUN BARRIO.",
+    "text": "Barrio’s Barbershop è a Bergamo, in Via Pietro Ruggeri da Stabello72/A. Uno spazio dedicato a capelli e barba. Per scegliere il prossimo appuntamento, parla direttamente con la barberia.",
+    "action": "PARLIAMONE"
+  },
+  "portal": [
+    {
+      "label": "DOVE SIAMO",
+      "href": "#bergamo",
+      "photo": "chair"
+    },
+    {
+      "label": "SERVIZI",
+      "href": "#servizi",
+      "photo": "craft"
+    },
+    {
+      "label": "STILE",
+      "href": "#stile",
+      "photo": "style-one"
+    },
+    {
+      "label": "DIARIO",
+      "href": "#diario",
+      "photo": "hero"
+    },
+    {
+      "label": "CONTATTI",
+      "href": "#contatti",
+      "photo": "style-four"
+    }
+  ],
+  "location": {
+    "title": "A BERGAMO,\nNEL TUO GIRO.",
+    "eyebrow": "Dove siamo",
+    "subtitle": "Un indirizzo, un contatto diretto.",
+    "rows": [
+      {
+        "title": "VIA RUGGERI DA STABELLO",
+        "text": "Via Pietro Ruggeri da Stabello72/A, Bergamo. Apri la mappa per preparare il percorso.",
+        "label": "APRI LA MAPPA",
+        "href": "https://www.google.com/maps/search/?api=1&query=Barrio%27s+Barbershop+Via+Pietro+Ruggeri+da+Stabello+72+A+Bergamo"
+      },
+      {
+        "title": "PRIMA DI PASSARE",
+        "text": "Scrivi alla barberia per conoscere orari, disponibilità e prezzi aggiornati.",
+        "label": "CHIEDI SU WHATSAPP",
+        "href": "https://wa.me/393516048101"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Capelli e barba",
+    "title": "IL PROSSIMO\nTAGLIO INIZIA QUI.",
+    "action": "CHIEDI DISPONIBILITÀ",
+    "cards": [
+      {
+        "title": "CAPELLI",
+        "eyebrow": "Il tuo prossimo taglio",
+        "text": "Raccontaci come porti i capelli e cosa vorresti cambiare. Il primo passo è un messaggio.",
+        "action": "PARLIAMO DEL TAGLIO"
+      },
+      {
+        "title": "BARBA",
+        "eyebrow": "Il dettaglio che conta",
+        "text": "Chiedi informazioni sul servizio barba e concorda i dettagli direttamente con la barberia.",
+        "action": "CHIEDI PER LA BARBA"
+      },
+      {
+        "title": "APPUNTAMENTI",
+        "eyebrow": "Un contatto diretto",
+        "text": "Per disponibilità, orari e prezzi aggiornati, scrivi su WhatsApp. La barberia ti risponde sul canale ufficiale.",
+        "action": "SCRIVI ALLA BARBERIA"
+      }
+    ]
+  },
+  "portfolio": {
+    "eyebrow": "Idee di stile",
+    "title": "TROVA IL TUO\nPROSSIMO LOOK.",
+    "action": "VEDI IL PROFILO UFFICIALE",
+    "note": "Una selezione di immagini illustrative per parlare di stile. Non sono lavori o clienti della barberia.",
+    "photos": [
+      "style-one",
+      "style-four",
+      "style-five"
+    ]
+  },
+  "diary": {
+    "eyebrow": "Dal diario della barberia",
+    "title": "LO STILE\nFA STRADA.",
+    "action": "APRI IL REEL ORIGINALE",
+    "url": "https://www.facebook.com/reel/1181494590999904/",
+    "titleVideo": "Una tappa a Città del Messico",
+    "text": "Nel Reel pubblicato il10 dicembre, la pagina ufficiale racconta una tappa a Città del Messico e un invito a incontrare altri barbieri. Un episodio di viaggio: l’indirizzo della barberia resta a Bergamo.",
+    "notice": "Video originale dalla pagina Facebook ufficiale. Il lettore si attiva quando scegli di caricarlo e si chiude quando esci da questa sezione.",
+    "load": "CARICA IL VIDEO FACEBOOK",
+    "close": "CHIUDI IL VIDEO",
+    "frameTitle": "Barrio’s Barbershop — diario da Città del Messico"
+  },
+  "marquee": [
+    "CAPELLI",
+    "BARBA",
+    "BERGAMO",
+    "BARRIO’S"
+  ],
+  "footer": {
+    "eyebrow": "Il prossimo appuntamento",
+    "first": "FACCI",
+    "last": "UN FISCHIO.",
+    "action": "SCRIVICI SU WHATSAPP",
+    "addressTitle": "La barberia",
+    "contactTitle": "Contatti",
+    "note": "Fotografie illustrative con licenza Pexels: non ritraggono i locali, lo staff o i clienti di Barrio’s. Il video è pubblicato dalla pagina Facebook ufficiale.",
+    "preview": "Anteprima indipendente realizzata per Barrio’s Barbershop. Il nome e i recapiti provengono da fonti pubbliche; questa proposta grafica è da approvare.",
+    "photos": [
+      "style-one",
+      "style-two",
+      "style-three",
+      "style-four",
+      "style-five",
+      "style-six"
+    ]
+  },
+  "ui": {
+    "skip": "Vai al contenuto",
+    "menu": "Apri il menu",
+    "closeMenu": "Chiudi il menu",
+    "illustrative": "Foto illustrativa",
+    "facebook": "Facebook ufficiale ↗",
+    "email": "Scrivi una e-mail",
+    "pause": "Ferma lo scorrimento",
+    "resume": "Riprendi lo scorrimento",
+    "preview": "Anteprima proposta",
+    "menuTitle": "Esplora Barrio’s"
+  }
+}

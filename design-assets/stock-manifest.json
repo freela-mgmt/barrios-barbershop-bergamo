@@ -1,0 +1,146 @@
+[
+  {
+    "slot": "hero",
+    "id": 35160058,
+    "author": "Emrehan \u00c7olak",
+    "source": "https://www.pexels.com/photo/barber-skillfully-trims-customer-s-hair-in-shop-35160058/",
+    "download": "https://images.pexels.com/photos/35160058/pexels-photo-35160058.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/hero.webp",
+    "dimensions": [
+      1800,
+      1200
+    ],
+    "sha256": "39f97df5b14633d9927e8e86f8e419847811d61fb2b6faac33866d07471f1bcd",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  },
+  {
+    "slot": "craft",
+    "id": 3105409,
+    "author": "Tim Mossholder",
+    "source": "https://www.pexels.com/photo/barber-cutting-man-s-hair-3105409/",
+    "download": "https://images.pexels.com/photos/3105409/pexels-photo-3105409.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/craft.webp",
+    "dimensions": [
+      1200,
+      1800
+    ],
+    "sha256": "7fa17b9f6661da3cf8dbf633b9c0ae40a586478de11b020d20b7a8d051d5d43a",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  },
+  {
+    "slot": "chair",
+    "id": 9992818,
+    "author": "Alex Urezkov",
+    "source": "https://www.pexels.com/photo/a-man-having-a-haircut-in-a-barber-shop-9992818/",
+    "download": "https://images.pexels.com/photos/9992818/pexels-photo-9992818.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/chair.webp",
+    "dimensions": [
+      1200,
+      1800
+    ],
+    "sha256": "95589e25b196f137251ce8094a3a8be4a5ec38455018764d777241e5ff4c8073",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  },
+  {
+    "slot": "style-one",
+    "id": 15932225,
+    "author": "Ram Rawat",
+    "source": "https://www.pexels.com/photo/side-view-of-a-young-man-with-a-trendy-haircut-15932225/",
+    "download": "https://images.pexels.com/photos/15932225/pexels-photo-15932225.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/style-one.webp",
+    "dimensions": [
+      1461,
+      1800
+    ],
+    "sha256": "165ddfd9bc6d448c0a2f97a76720cb7bae74c766d8aa41efe3d2ffdd01083699",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  },
+  {
+    "slot": "style-two",
+    "id": 4057104,
+    "author": "Kate Trifo",
+    "source": "https://www.pexels.com/photo/man-shaving-his-hair-4057104/",
+    "download": "https://images.pexels.com/photos/4057104/pexels-photo-4057104.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/style-two.webp",
+    "dimensions": [
+      1200,
+      1800
+    ],
+    "sha256": "c71071e8a50fc8d0b8ebf2ace07e8bc4d023091b22eee62e623a5a88c0807352",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  },
+  {
+    "slot": "style-three",
+    "id": 16067219,
+    "author": "Ali \u0130\u015fbilir",
+    "source": "https://www.pexels.com/photo/studio-portrait-of-a-young-man-with-a-stubble-16067219/",
+    "download": "https://images.pexels.com/photos/16067219/pexels-photo-16067219.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/style-three.webp",
+    "dimensions": [
+      1213,
+      1800
+    ],
+    "sha256": "6639ab43d02bfbeea0872d0743e7cec3a712cfa1bab208e0d244268dfb00466f",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  },
+  {
+    "slot": "style-four",
+    "id": 17928570,
+    "author": "Pexels User",
+    "source": "https://www.pexels.com/photo/man-with-dyed-hair-in-black-and-white-17928570/",
+    "download": "https://images.pexels.com/photos/17928570/pexels-photo-17928570.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/style-four.webp",
+    "dimensions": [
+      1431,
+      1800
+    ],
+    "sha256": "6a93d10f2ad3e8468a0f367e0de0eea6dfc12adb7a2a1bafbc6a78f78491b155",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  },
+  {
+    "slot": "style-five",
+    "id": 20638028,
+    "author": "112 barberias",
+    "source": "https://www.pexels.com/photo/portrait-of-a-man-in-a-hair-salon-20638028/",
+    "download": "https://images.pexels.com/photos/20638028/pexels-photo-20638028.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/style-five.webp",
+    "dimensions": [
+      1350,
+      1800
+    ],
+    "sha256": "43d9c8828417db5a45127838df4a8ef6a2f9630495e951668b891f4ca74e1051",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  },
+  {
+    "slot": "style-six",
+    "id": 15299293,
+    "author": "Marlon Alves",
+    "source": "https://www.pexels.com/photo/man-posing-on-black-background-15299293/",
+    "download": "https://images.pexels.com/photos/15299293/pexels-photo-15299293.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/style-six.webp",
+    "dimensions": [
+      1200,
+      1800
+    ],
+    "sha256": "91204f7372d5281bf727dbebbc1df01e480589799d0295c78a662d45d41616e7",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  }
+]

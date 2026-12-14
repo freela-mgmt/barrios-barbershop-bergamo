@@ -1,0 +1,26 @@
+{
+  "title": "Barrio’s Barbershop — Preview documentation",
+  "description": "T0 static Italian proposal based on the engineered CRISP homepage, using public Bergamo identity and contacts.",
+  "sections": [
+    {
+      "title": "Content and contacts",
+      "text": "One Bergamo address, validated WhatsApp and published Outlook business email. No unverified hours, prices, ratings, branches or staff claims."
+    },
+    {
+      "title": "Reference and visual authority",
+      "text": "CRISP internal scroll,600ms bottom-right page-scaling menu,400ms hover images,300ms accordion,10s continuous row. UI/UX Pro Max Outfit/Work Sans and exact blue/orange palette. Different licensed illustrative Pexels photos."
+    },
+    {
+      "title": "Official public video",
+      "text": "Native Facebook player uses the original30second public travel Reel. Mexico is a travel episode, not the shop location. User-triggered load, native controls and unload when hidden/offscreen."
+    },
+    {
+      "title": "Scope and configuration",
+      "text": "Static Next export, JSON CMS through validated domain port/infra adapter/factory and ConfigManager. No forms/backend. Config provider and CMS provider are replaceable registry keys."
+    },
+    {
+      "title": "Checks",
+      "text": "Build/export and direct browser visual, contact, media, responsive, reduced-motion and fidelity review required. Lighthouse on. Tests, lint, Storybook and coverage off."
+    }
+  ]
+}

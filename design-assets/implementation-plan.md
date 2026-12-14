@@ -1,0 +1,3 @@
+# Scope and composition
+
+T0 static monorepo, apps/web and apps/docs, validated JSON CMS and configuration factory. Barber catalog supplies offer/contact editorial requirements; source blueprint owns composition. Independent components authored from CRISP measurements; no prior business layout reused. Proposed typographic wordmark; all nine licensed photos explicitly illustrative. Official public30second Facebook Reel, contextual travel episode. No prices/hours/years/multiple branches/academy/partner claims or submission forms. Build/export plus browser fidelity/media/motion and published Lighthouse. Disabled optional checks remain off. Publication freela-mgmt Pages only. Review recipient user only; no establishment dispatch.
