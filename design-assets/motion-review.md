@@ -1,0 +1,5 @@
+# Direct motion and accessibility review
+
+Menu standard pointer scales full internal scroll-root viewport to bottom-right quarter,600ms exact sampled quartic in/out; actual source/new temporal samples and recordings. Menu close/Escape restores page, inert background, focus return and trapped links. Keyboard and reduced no transition property. Header direction400ms ease-out preserved; restored at scrolltop<=250 to fix source offscreen-burger bug. Accordion300ms quadratic in/out; opens height grid0fr→1fr and flips arrow180; prior closes. Hover desktop400ms quadratic out,1.1→1±2deg, persistent last; keyboard selection no extra random. Ticker10s linear infinite reverse; pause control and reduced static. No unrelated entrance effects. Video native user controls, loads only by choice, unloads offscreen/hidden.
+
+Observed reduced computed transition-property:none even though non-operative duration retains0.6s. This means instant, not failed reduced state. Browser errors0, visible brokenimages0, root scrollWidth equals clientWidth. Build web/docs successful; optional tests/lint/coverage/Storybook disabled.

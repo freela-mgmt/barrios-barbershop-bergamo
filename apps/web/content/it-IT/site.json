@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Barrio’s Barbershop — Bergamo",
-    "description": "Capelli e barba a Bergamo. Barrio’s Barbershop, Via Pietro Ruggeri da Stabello72/A. Contatti diretti su WhatsApp e Facebook."
+    "description": "Capelli e barba a Bergamo. Barrio’s Barbershop, Via Pietro Ruggeri da Stabello 72/A. Contatti diretti su WhatsApp e Facebook."
   },
   "brand": {
     "name": "BARRIO’S",
@@ -13,7 +13,7 @@
     "whatsapp": "https://wa.me/393516048101",
     "facebook": "https://www.facebook.com/people/Barrios-Barbershop/100056493019102/",
     "maps": "https://www.google.com/maps/search/?api=1&query=Barrio%27s+Barbershop+Via+Pietro+Ruggeri+da+Stabello+72+A+Bergamo",
-    "address": "Via Pietro Ruggeri da Stabello72/A, Bergamo"
+    "address": "Via Pietro Ruggeri da Stabello 72/A, Bergamo"
   },
   "nav": [
     {
@@ -49,7 +49,7 @@
     "eyebrow": "La barberia",
     "location": "Bergamo, Italia",
     "title": "UN TAGLIO.\nUN RITMO.\nUN BARRIO.",
-    "text": "Barrio’s Barbershop è a Bergamo, in Via Pietro Ruggeri da Stabello72/A. Uno spazio dedicato a capelli e barba. Per scegliere il prossimo appuntamento, parla direttamente con la barberia.",
+    "text": "Barrio’s Barbershop è a Bergamo, in Via Pietro Ruggeri da Stabello 72/A. Uno spazio dedicato a capelli e barba. Per scegliere il prossimo appuntamento, parla direttamente con la barberia.",
     "action": "PARLIAMONE"
   },
   "portal": [
@@ -86,7 +86,7 @@
     "rows": [
       {
         "title": "VIA RUGGERI DA STABELLO",
-        "text": "Via Pietro Ruggeri da Stabello72/A, Bergamo. Apri la mappa per preparare il percorso.",
+        "text": "Via Pietro Ruggeri da Stabello 72/A, Bergamo. Apri la mappa per preparare il percorso.",
         "label": "APRI LA MAPPA",
         "href": "https://www.google.com/maps/search/?api=1&query=Barrio%27s+Barbershop+Via+Pietro+Ruggeri+da+Stabello+72+A+Bergamo"
       },
@@ -136,11 +136,11 @@
   },
   "diary": {
     "eyebrow": "Dal diario della barberia",
-    "title": "LO STILE\nFA STRADA.",
+    "title": "DIARIO",
     "action": "APRI IL REEL ORIGINALE",
     "url": "https://www.facebook.com/reel/1181494590999904/",
     "titleVideo": "Una tappa a Città del Messico",
-    "text": "Nel Reel pubblicato il10 dicembre, la pagina ufficiale racconta una tappa a Città del Messico e un invito a incontrare altri barbieri. Un episodio di viaggio: l’indirizzo della barberia resta a Bergamo.",
+    "text": "Nel Reel pubblicato il 10 dicembre, la pagina ufficiale racconta una tappa a Città del Messico e un invito a incontrare altri barbieri. Un episodio di viaggio: l’indirizzo della barberia resta a Bergamo.",
     "notice": "Video originale dalla pagina Facebook ufficiale. Il lettore si attiva quando scegli di caricarlo e si chiude quando esci da questa sezione.",
     "load": "CARICA IL VIDEO FACEBOOK",
     "close": "CHIUDI IL VIDEO",
